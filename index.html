@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KRISH — Student • Creator • Innovator</title>
+    <meta name="description" content="KRISH — Student • Creator • Innovator. A cinematic, neon, glassmorphism portfolio with GSAP, AOS, Lottie, and Swiper." />
+    <meta name="keywords" content="Krish, portfolio, student, creator, innovator, GSAP, AOS, Lottie, Swiper, glassmorphism, neon" />
+    <meta name="theme-color" content="#0a0a0a" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KRISH — Student • Creator • Innovator" />
+    <meta property="og:description" content="A cinematic, neon, glassmorphism portfolio with Spider-Verse x Iron Man HUD vibes." />
+    <meta property="og:image" content="/assets/og-image.jpg" />
+    <meta property="og:url" content="https://example.com" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KRISH — Student • Creator • Innovator" />
+    <meta name="twitter:description" content="A cinematic, neon, glassmorphism portfolio with Spider-Verse x Iron Man HUD vibes." />
+    <meta name="twitter:image" content="/assets/og-image.jpg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@9/swiper-bundle.min.css" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/styles.css" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Krish",
+        "alternateName": "KRISH",
+        "jobTitle": "Student",
+        "description": "Student • Creator • Innovator",
+        "url": "https://example.com",
+        "sameAs": [
+          "https://instagram.com/krishborekar",
+          "https://t.me/xymif"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true">
+      <div class="preloader-inner glass">
+        <pre class="preloader-console" aria-label="Loading">
+> BOOT SEQUENCE INIT
+> KRISH HUD v1.0
+> LOADING MODULES: [GSAP][AOS][LOTTIE][SWIPER]
+> AUTH: GUEST
+> STATUS: OK
+> ENTERING NEONSPACE...
+        </pre>
+        <div class="loader-bar"><span></span></div>
+      </div>
+    </div>
+
+    <!-- Background HUD / Lottie Layers -->
+    <div class="bg-layer">
+      <div id="lottie-spiderverse" class="lottie-bg" aria-hidden="true"></div>
+      <div id="lottie-hud" class="lottie-hud" aria-hidden="true"></div>
+      <div class="hud-corner hud-tl" aria-hidden="true"></div>
+      <div class="hud-corner hud-tr" aria-hidden="true"></div>
+      <div class="hud-corner hud-bl" aria-hidden="true"></div>
+      <div class="hud-corner hud-br" aria-hidden="true"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header id="navbar" class="navbar glass" role="banner">
+      <div class="nav-content">
+        <a href="#home" class="brand" aria-label="KRISH Home">KRISH</a>
+        <nav class="nav-links" role="navigation" aria-label="Primary">
+          <a href="#home" class="nav-link active">
+            <span>Home</span>
+            <svg viewBox="0 0 120 10" preserveAspectRatio="none" aria-hidden="true"><path d="M5 5 Q 60 0 115 5" /></svg>
+          </a>
+          <a href="#about" class="nav-link">
+            <span>About</span>
+            <svg viewBox="0 0 120 10" preserveAspectRatio="none"><path d="M5 5 Q 60 0 115 5" /></svg>
+          </a>
+          <a href="#favourites" class="nav-link">
+            <span>Favourites</span>
+            <svg viewBox="0 0 120 10" preserveAspectRatio="none"><path d="M5 5 Q 60 0 115 5" /></svg>
+          </a>
+          <a href="#music" class="nav-link">
+            <span>Music</span>
+            <svg viewBox="0 0 120 10" preserveAspectRatio="none"><path d="M5 5 Q 60 0 115 5" /></svg>
+          </a>
+          <a href="#contact" class="nav-link">
+            <span>Contact</span>
+            <svg viewBox="0 0 120 10" preserveAspectRatio="none"><path d="M5 5 Q 60 0 115 5" /></svg>
+          </a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="btn btn-ghost" aria-pressed="true" aria-label="Toggle theme">Dark</button>
+          <button id="sfxToggle" class="btn btn-ghost" aria-pressed="false" aria-label="Toggle sound effects">SFX Off</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <!-- Hero -->
+      <section id="home" class="section hero" aria-label="Hero">
+        <div class="hero-inner">
+          <h1 class="hero-title" aria-label="KRISH">
+            <span id="heroText" class="glitch-text" data-text="KRISH">KRISH</span>
+          </h1>
+          <p class="hero-subtitle">Student • Creator • Innovator</p>
+          <div class="hero-ctas">
+            <a href="#favourites" class="btn btn-primary">View Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+          <div id="lottie-hero-icon" class="hero-icon" aria-hidden="true"></div>
+        </div>
+        <div class="section-divider" aria-hidden="true"></div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section about" aria-label="About me">
+        <div class="container">
+          <div class="about-header">
+            <h2 class="section-title" data-aos="zoom-in">About Me</h2>
+            <div class="now-learning chip glass" data-aos="fade-up" aria-live="polite">
+              <span class="dot" aria-hidden="true"></span>
+              <span>Now Learning: <strong id="learningTopic">JavaScript animations</strong></span>
+            </div>
+          </div>
+
+          <div class="grid about-grid">
+            <article class="card glass card-about" data-aos="fade-up">
+              <h3>Bio</h3>
+              <p>
+                I’m Krish, a class 11 (PCM) student with a creator’s mindset and a love for cinematic, high-energy visuals. I craft polished edits, design engaging content, and explore new tech to level up every project. With hands-on experience in YouTube strategy and basic web dev, I turn ideas into premium, interactive experiences—always learning, always building.
+              </p>
+              <p class="edu">Education: <strong>11th Standard — Physics, Chemistry, Mathematics (PCM)</strong></p>
+            </article>
+
+            <article class="card glass card-list" data-aos="fade-up" data-aos-delay="100">
+              <div class="card-icon" id="lottie-hobby" aria-hidden="true"></div>
+              <h3>Hobbies</h3>
+              <ul class="dot-list">
+                <li>Advanced video editing</li>
+                <li>Creative content production</li>
+                <li>Exploring emerging tech</li>
+                <li>Deep-dive web research</li>
+                <li>Expanding world knowledge</li>
+              </ul>
+            </article>
+
+            <article class="card glass card-list" data-aos="fade-up" data-aos-delay="150">
+              <div class="card-icon" id="lottie-skill" aria-hidden="true"></div>
+              <h3>Skills</h3>
+              <ul class="dot-list">
+                <li>Editing & post-production</li>
+                <li>Content creation & YouTube mastery</li>
+                <li>Creative storytelling</li>
+                <li>Basic coding (HTML/CSS/JS)</li>
+                <li>Strong GK & trend analysis</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <div class="section-divider" aria-hidden="true"></div>
+      </section>
+
+      <!-- Favourites -->
+      <section id="favourites" class="section favourites" aria-label="Favourites">
+        <div class="container">
+          <h2 class="section-title" data-aos="zoom-in">Favourites — Movies & Series</h2>
+
+          <div class="carousel-group">
+            <div class="carousel-header">
+              <h3>Hollywood</h3>
+              <div class="swiper-nav">
+                <button class="swiper-button-prev holly-prev" aria-label="Previous"></button>
+                <button class="swiper-button-next holly-next" aria-label="Next"></button>
+              </div>
+            </div>
+            <div class="swiper posters-swiper" id="hollywood-swiper">
+              <div class="swiper-wrapper">
+                <!-- Example slide; TODO: replace data-src with real TMDB poster paths saved to /assets/posters -->
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A team explores a wormhole in space in an attempt to ensure humanity's survival.">
+                    <div class="sparkle" aria-hidden="true"></div>
+                    <img class="poster-img" alt="Interstellar (2014) poster" data-src="/assets/posters/interstellar.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Interstellar</h4>
+                        <p>2014 • 8.6</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Interstellar+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A thief who steals corporate secrets through dream-sharing technology is given an inverse task.">
+                    <div class="sparkle" aria-hidden="true"></div>
+                    <img class="poster-img" alt="Inception (2010) poster" data-src="/assets/posters/inception.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Inception</h4>
+                        <p>2010 • 8.8</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Inception+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="Two imprisoned men bond over years, finding solace and eventual redemption.">
+                    <div class="sparkle" aria-hidden="true"></div>
+                    <img class="poster-img" alt="The Shawshank Redemption (1994) poster" data-src="/assets/posters/shawshank.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>The Shawshank Redemption</h4>
+                        <p>1994 • 9.3</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Shawshank+Redemption+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A dramatized account of Facebook's founding by Mark Zuckerberg and friends.">
+                    <div class="sparkle" aria-hidden="true"></div>
+                    <img class="poster-img" alt="The Social Network (2010) poster" data-src="/assets/posters/social-network.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>The Social Network</h4>
+                        <p>2010 • 7.8</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=The+Social+Network+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- All Marvel, DC, Avatar, Spider-Man entries -->
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A cinematic universe of heroes and epic battles.">
+                    <div class="sparkle" aria-hidden="true"></div>
+                    <img class="poster-img" alt="Marvel Studios poster" data-src="/assets/posters/marvel.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Marvel Cinematic Universe</h4>
+                        <p>2008– • Various</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Marvel+movie+trailers" target="_blank" rel="noopener">Watch Trailers</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="Heroes of DC Comics across eras and timelines.">
+                    <div class="sparkle" aria-hidden="true"></div>
+                    <img class="poster-img" alt="DC poster" data-src="/assets/posters/dc.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>DC Universe</h4>
+                        <p>1978– • Various</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=DC+movie+trailers" target="_blank" rel="noopener">Watch Trailers</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A paraplegic Marine dispatched to the moon Pandora becomes torn between following his orders and protecting the world he feels is his home.">
+                    <div class="sparkle" aria-hidden="true"></div>
+                    <img class="poster-img" alt="Avatar poster" data-src="/assets/posters/avatar.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Avatar</h4>
+                        <p>2009 • 7.8</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Avatar+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="All Spider-Man movies across universes and eras.">
+                    <div class="sparkle" aria-hidden="true"></div>
+                    <img class="poster-img" alt="Spider-Man poster" data-src="/assets/posters/spiderman.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Spider-Man (All)</h4>
+                        <p>2002– • Various</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Spider+Man+movie+trailers" target="_blank" rel="noopener">Watch Trailers</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-group">
+            <div class="carousel-header">
+              <h3>Bollywood</h3>
+              <div class="swiper-nav">
+                <button class="swiper-button-prev boli-prev" aria-label="Previous"></button>
+                <button class="swiper-button-next boli-next" aria-label="Next"></button>
+              </div>
+            </div>
+            <div class="swiper posters-swiper" id="bollywood-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="Three friends navigate the pressures of engineering college in India.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="3 Idiots poster" data-src="/assets/posters/3-idiots.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>3 Idiots</h4>
+                        <p>2009 • 8.4</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=3+Idiots+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A hero discovers his origins and powers while fighting for justice.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Krrish poster" data-src="/assets/posters/krrish.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Krrish</h4>
+                        <p>2006 • 6.4</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Krrish+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A soft-hearted man goes on a journey with a lost Pakistani girl to reunite her with her family.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Bajrangi Bhaijaan poster" data-src="/assets/posters/bajrangi-bhaijaan.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Bajrangi Bhaijaan</h4>
+                        <p>2015 • 8.0</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Bajrangi+Bhaijaan+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A high-octane action thriller with themes of justice and revenge.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Jawan poster" data-src="/assets/posters/jawan.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Jawan</h4>
+                        <p>2023 • 7.0</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Jawan+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A heartfelt drama exploring friendship, migration, and dreams.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Dunki poster" data-src="/assets/posters/dunki.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Dunki</h4>
+                        <p>2023 • 7.1</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Dunki+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-group">
+            <div class="carousel-header">
+              <h3>Series</h3>
+              <div class="swiper-nav">
+                <button class="swiper-button-prev series-prev" aria-label="Previous"></button>
+                <button class="swiper-button-next series-next" aria-label="Next"></button>
+              </div>
+            </div>
+            <div class="swiper posters-swiper" id="series-swiper">
+              <div class="swiper-wrapper">
+                <!-- Add many slides; a few examples shown -->
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A gang of robbers plan the most perfect robbery in Spanish history.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Money Heist poster" data-src="/assets/posters/money-heist.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Money Heist</h4>
+                        <p>2017–2021 • 8.2</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Money+Heist+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A family saga with a supernatural twist, set in a German town.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Dark poster" data-src="/assets/posters/dark.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Dark</h4>
+                        <p>2017–2020 • 8.7</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Dark+series+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="Kids uncover mysteries in their small town after a boy vanishes.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Stranger Things poster" data-src="/assets/posters/stranger-things.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Stranger Things</h4>
+                        <p>2016– • 8.7</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Stranger+Things+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A chemistry teacher turns to a life of crime after a cancer diagnosis.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Breaking Bad poster" data-src="/assets/posters/breaking-bad.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Breaking Bad</h4>
+                        <p>2008–2013 • 9.5</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Breaking+Bad+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="Nine noble families wage war against each other in order to gain control over the mythical land of Westeros.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Game of Thrones poster" data-src="/assets/posters/got.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Game of Thrones</h4>
+                        <p>2011–2019 • 9.2</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Game+of+Thrones+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A young girl with psychic abilities navigates a world of mystery and danger.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Wednesday poster" data-src="/assets/posters/wednesday.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Wednesday</h4>
+                        <p>2022– • 8.1</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Wednesday+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="Mysterious happenings plague a small town and its residents.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="From poster" data-src="/assets/posters/from.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>From</h4>
+                        <p>2022– • 7.7</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=From+series+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A realistic portrayal of student life in Kota's coaching hubs.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Kota Factory poster" data-src="/assets/posters/kota-factory.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Kota Factory</h4>
+                        <p>2019– • 8.4</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Kota+Factory+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="An artist is forced into the world of crime and fraud.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Farzi poster" data-src="/assets/posters/farzi.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Farzi</h4>
+                        <p>2023– • 8.3</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Farzi+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="The rise and fall of Mumbai stockbroker Harshad Mehta.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Scam 1992 poster" data-src="/assets/posters/scam-1992.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Scam 1992</h4>
+                        <p>2020 • 9.3</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Scam+1992+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="Diverse superheroes tackle threats across the Marvel multiverse.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Marvel Series poster" data-src="/assets/posters/marvel-series.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Marvel Series</h4>
+                        <p>2015– • Various</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Marvel+series+trailers" target="_blank" rel="noopener">Watch Trailers</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A suave thief returns to steal only from the filthy rich.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Lupin poster" data-src="/assets/posters/lupin.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Lupin</h4>
+                        <p>2021– • 7.5</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Lupin+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="poster-card card-09" tabindex="0" data-tooltip="A drug kingpin's rise in Colombia and the agents who pursue him.">
+                    <div class="sparkle"></div>
+                    <img class="poster-img" alt="Narcos poster" data-src="/assets/posters/narcos.jpg" />
+                    <div class="poster-overlay">
+                      <div class="poster-info">
+                        <h4>Narcos</h4>
+                        <p>2015–2017 • 8.8</p>
+                        <a class="btn btn-outline btn-xs" href="https://www.youtube.com/results?search_query=Narcos+trailer" target="_blank" rel="noopener">Watch Trailer</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="section-divider" aria-hidden="true"></div>
+      </section>
+
+      <!-- Music -->
+      <section id="music" class="section music" aria-label="Music">
+        <div class="container">
+          <h2 class="section-title" data-aos="zoom-in">Music</h2>
+          <div class="music-card glass" data-aos="fade-up">
+            <div id="lottie-soundwave" class="soundwave" aria-hidden="true"></div>
+            <div class="spotify-embed">
+              <!-- TODO: Replace with personal playlist/track -->
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator" width="100%" height="380" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify Player"></iframe>
+            </div>
+          </div>
+        </div>
+        <div class="section-divider" aria-hidden="true"></div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section contact" aria-label="Contact">
+        <div class="container">
+          <h2 class="section-title" data-aos="zoom-in">Contact</h2>
+
+          <div class="social-grid">
+            <a class="social-btn social-12 glass" href="https://instagram.com/krishborekar" target="_blank" rel="noopener" aria-label="Instagram @krishborekar">
+              <span class="social-icon" id="lottie-instagram" aria-hidden="true"></span>
+              <span class="social-label">@krishborekar</span>
+            </a>
+
+            <a class="social-btn social-12 glass" href="https://t.me/xymif" target="_blank" rel="noopener" aria-label="Telegram @xymif">
+              <span class="social-icon" id="lottie-telegram" aria-hidden="true"></span>
+              <span class="social-label">@xymif</span>
+            </a>
+          </div>
+
+          <form id="contactForm" class="contact-form glass" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+            </div>
+            <label class="full">
+              <span>Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <span class="btn-shine"></span>
+                Send Message
+              </button>
+              <div class="toggles">
+                <label class="switch">
+                  <input type="checkbox" id="toggleSfx" />
+                  <span>Ambient SFX</span>
+                </label>
+              </div>
+            </div>
+            <p class="form-note">No backend wired. This form shows a success toast for demo.</p>
+          </form>
+
+          <div id="toast" role="status" aria-live="polite" class="toast" hidden>
+            Message sent! I’ll get back to you soon.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> KRISH • Crafted with GSAP, AOS, Lottie, Swiper • Spider-Verse × Iron Man HUD</p>
+      </div>
+    </footer>
+
+    <!-- External Libraries -->
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js" defer></script>
+    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+    <script src="https://unpkg.com/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+    <script src="https://unpkg.com/swiper@9/swiper-bundle.min.js" defer></script>
+
+    <!-- App -->
+    <script src="/app.js" defer></script>
+    <script>
+      // ripple pointer tracking for social buttons
+      window.addEventListener('pointermove', (e) => {
+        const t = e.target;
+        if (!(t instanceof HTMLElement)) return;
+        const btn = t.closest('.social-btn');
+        if (!btn) return;
+        const r = btn.getBoundingClientRect();
+        btn.style.setProperty('--x', `${e.clientX - r.left}px`);
+        btn.style.setProperty('--y', `${e.clientY - r.top}px`);
+      }, { passive: true });
+    </script>
+  </body>
+</html>
